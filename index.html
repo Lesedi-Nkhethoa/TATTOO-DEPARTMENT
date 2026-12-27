@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TATTOO DEPARTMENT</title>
+    <meta
+      name="Tattoo Studio in The Vaal Triangle"
+      content="Custom tattoo studio: fine line, blackwork, realism, cover-ups and piercings."
+    />
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="glow" aria-hidden="true"></div>
+
+    <header class="header">
+      <a class="logo" href="#home">Tattoo <span>Dept.</span></a>
+      <button
+        class="burger"
+        aria-expanded="false"
+        aria-controls="nav"
+        aria-label="Menu"
+      >
+        <i></i><i></i><i></i>
+      </button>
+      <nav id="nav" aria-label="Main">
+        <a href="#home">Home</a><a href="#artists">Artist</a
+        ><a href="#services">Services</a><a href="#gallery">Gallery</a
+        ><a href="#faqs">FAQs</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="wrap">
+          <h1><span>Ink.</span> <span>Identity.</span> <span>Art.</span></h1>
+          <p>
+            <strong class="brand">Tattoo Dept.</strong> is a custom tattoo
+            studio where your story becomes artwork made for your skin only.
+          </p>
+          <div class="actions">
+            <a class="btn ghost" href="#gallery">View Our Work</a>
+          </div>
+        </div>
+        <a class="scroll" href="#artists">Scroll</a>
+      </section>
+
+      <section id="artists" class="section wrap">
+        <h2 class="reveal">The Artist</h2>
+        <div class="grid" id="artistList"></div>
+      </section>
+      <section id="services" class="section alt">
+        <div class="wrap">
+          <h2 class="reveal">Services</h2>
+          <div class="grid" id="serviceList"></div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section wrap">
+        <h2 class="reveal">The Work</h2>
+        <div class="gallery" id="galleryList"></div>
+      </section>
+
+      <section id="faqs" class="section wrap narrow">
+        <h2 class="reveal">FAQs</h2>
+        <div id="faqList"></div>
+      </section>
+
+      <section id="journal" class="section wrap">
+        <h2 class="reveal">Journal</h2>
+        <div class="grid" id="postList"></div>
+      </section>
+
+      <section id="contact" class="section wrap">
+        <div class="reveal">
+          <h2>Find Us</h2>
+          <address id="contactList"></address>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer wrap">
+      <p class="logo">Tattoo <span>Dept.</span></p>
+      <p class="socials" id="socials"></p>
+      <small
+        >&copy; <span id="year"></span> Tattoo Dept. All rights reserved. <br />
+        Proudly designed and developed by
+        <strong>Lesedi Nkhethoa</strong></small
+      >
+    </footer>
+
+    <dialog class="lightbox" aria-label="Image viewer">
+      <button data-act="close" aria-label="Close">&times;</button>
+      <button data-act="prev" aria-label="Previous image">&lsaquo;</button>
+      <figure>
+        <img alt="" />
+        <figcaption></figcaption>
+      </figure>
+      <button data-act="next" aria-label="Next image">&rsaquo;</button>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
