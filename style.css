@@ -7,11 +7,12 @@
   --blue: #1546c7;
   --blue-tint: #e3ecff;
   --error: #b3261e;
+  --hero-red: #d72638;
   --space: clamp(1.25rem, 4vw, 3rem);
   --section: clamp(5rem, 11vw, 9rem);
   --display: "Anton", Impact, sans-serif;
   --body: "Archivo", system-ui, sans-serif;
-  --hero-image: url("hero-tattoo.png");
+  --hero-image: url("run.jpg");
 }
 * {
   box-sizing: border-box;
@@ -201,17 +202,6 @@ nav a:hover {
   inset: 0;
   background: var(--hero-image) center center/cover no-repeat;
 }
-.hero-bg::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(255, 255, 255, 0.35) 0%,
-    rgba(255, 255, 255, 0.08) 55%,
-    rgba(0, 0, 0, 0.08) 100%
-  );
-}
 .hero .wrap {
   position: relative;
 }
@@ -220,18 +210,24 @@ h1 {
 }
 h1 span {
   display: inline-block;
+  color: #fff;
   animation: rise 1s both cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 h1 span:nth-child(2) {
   animation-delay: 0.2s;
-  color: var(--blue);
+  color: var(--hero-red);
 }
 h1 span:nth-child(3) {
   animation-delay: 0.4s;
+  color: #fff;
 }
 .hero p {
   max-width: 34rem;
   margin-block: 1.5rem;
+  color: #fff;
+}
+.hero p .brand {
+  color: var(--hero-red);
 }
 .actions {
   display: flex;
@@ -246,6 +242,7 @@ h1 span:nth-child(3) {
   font-size: 0.8rem;
   text-decoration: none;
   text-align: center;
+  color: #fff;
 }
 .scroll::after {
   content: "";
@@ -253,14 +250,14 @@ h1 span:nth-child(3) {
   width: 1px;
   height: 40px;
   margin: 0.3rem auto 0;
-  background: var(--text);
+  background: #fff;
   animation: drop 1.8s infinite;
 }
 .btn {
   display: inline-block;
-  background: var(--blue);
+  background: var(--hero-red);
   color: #fff;
-  border: 1px solid var(--blue);
+  border: 1px solid var(--hero-red);
   border-radius: 999px;
   padding: 0.9rem 1.6rem;
   font: 700 1rem var(--body);
@@ -274,8 +271,8 @@ h1 span:nth-child(3) {
 }
 .ghost {
   background: transparent;
-  color: var(--text);
-  border-color: var(--text);
+  color: var(--hero-red);
+  border-color: var(--hero-red);
 }
 .stats {
   display: flex;
